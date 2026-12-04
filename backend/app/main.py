@@ -226,7 +226,7 @@ def create_app(settings: Settings | None = None, store: Store | None = None, mod
         yield
         await rt.close()
 
-    app = FastAPI(title="Pranav portfolio API", lifespan=lifespan)
+    app = app = FastAPI( title="Pranav portfolio API", lifespan=lifespan, telemetry={"logs": False}, )
     app.add_middleware(CORSMiddleware, allow_origins=settings.cors_list, allow_methods=["*"], allow_headers=["*"])
     app.include_router(api)
     app.include_router(admin)
