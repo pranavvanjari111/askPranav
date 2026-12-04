@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Python",
+    "category": "language"
+  },
+  {
+    "name": "Java",
+    "category": "language"
+  },
+  {
+    "name": "JavaScript",
+    "category": "language"
+  },
+  {
+    "name": "TypeScript",
+    "category": "language"
+  },
+  {
+    "name": "C++",
+    "category": "language"
+  },
+  {
+    "name": "React.js",
+    "category": "framework"
+  },
+  {
+    "name": "Node.js",
+    "category": "framework"
+  },
+  {
+    "name": "Express.js",
+    "category": "framework"
+  },
+  {
+    "name": "FastAPI",
+    "category": "framework"
+  },
+  {
+    "name": "MongoDB",
+    "category": "database"
+  },
+  {
+    "name": "PostgreSQL",
+    "category": "database"
+  },
+  {
+    "name": "MySQL",
+    "category": "database"
+  },
+  {
+    "name": "SQL",
+    "category": "database"
+  },
+  {
+    "name": "FAISS",
+    "category": "database"
+  },
+  {
+    "name": "ChromaDB",
+    "category": "database"
+  },
+  {
+    "name": "LangChain",
+    "category": "tool"
+  },
+  {
+    "name": "LangGraph",
+    "category": "tool"
+  },
+  {
+    "name": "DeepAgents",
+    "category": "tool"
+  },
+  {
+    "name": "Hugging Face",
+    "category": "tool"
+  },
+  {
+    "name": "OpenAI API",
+    "category": "tool"
+  },
+  {
+    "name": "Groq API",
+    "category": "tool"
+  },
+  {
+    "name": "Socket.IO",
+    "category": "tool"
+  },
+  {
+    "name": "Git",
+    "category": "tool"
+  },
+  {
+    "name": "GitHub",
+    "category": "tool"
+  },
+  {
+    "name": "Docker",
+    "category": "tool"
+  },
+  {
+    "name": "AWS",
+    "category": "tool"
+  },
+  {
+    "name": "Postman",
+    "category": "tool"
+  }
+]

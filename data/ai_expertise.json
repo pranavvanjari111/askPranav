@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "description": "Builds document-based question-answering systems: document ingestion and chunking, embeddings, semantic vector search, and context-aware, source-grounded answers.",
+    "tools": [
+      "LangChain",
+      "FAISS",
+      "ChromaDB",
+      "MongoDB Atlas",
+      "Sentence Transformers"
+    ],
+    "usedIn": [
+      "AI-Powered Enterprise Knowledge Assistant",
+      "askPranav AI Portfolio"
+    ]
+  },
+  {
+    "title": "Large Language Models (LLMs)",
+    "description": "Integrates LLMs into applications: prompt engineering, context windows, streaming responses and model APIs from OpenAI and Groq, with hands-on use of Hugging Face models.",
+    "tools": [
+      "OpenAI API",
+      "Groq API",
+      "Hugging Face",
+      "Transformers"
+    ],
+    "usedIn": [
+      "AI-Powered Enterprise Knowledge Assistant",
+      "Autonomous AI Customer Support Agent"
+    ]
+  },
+  {
+    "title": "LangGraph",
+    "description": "Designs stateful agent workflows with nodes, edges, conditional routing and shared state, including the chat pipeline behind this portfolio.",
+    "tools": [
+      "LangGraph",
+      "LangChain"
+    ],
+    "usedIn": [
+      "askPranav AI Portfolio",
+      "Autonomous AI Customer Support Agent"
+    ]
+  },
+  {
+    "title": "AI Agents",
+    "description": "Builds agents that understand a request, reason over several steps and call tools, for example knowledge-base search, ticket creation and customer-information retrieval.",
+    "tools": [
+      "LangGraph",
+      "LangChain",
+      "Tool Calling",
+      "OpenAI API"
+    ],
+    "usedIn": [
+      "Autonomous AI Customer Support Agent"
+    ]
+  },
+  {
+    "title": "Multi-Agent Systems",
+    "description": "Designs workflows where several specialized agents collaborate on a complex task, with delegation and coordination between them.",
+    "tools": [
+      "DeepAgents",
+      "LangGraph"
+    ],
+    "usedIn": []
+  }
+]

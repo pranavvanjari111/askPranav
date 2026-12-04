@@ -1,0 +1,21 @@
+# Tested with Python 3.12 (3.10+ should work)
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic-settings==2.16.3
+httpx==0.29.0
+
+# MongoDB Atlas
+motor==3.7.1
+pymongo==4.20.2
+dnspython==2.9.2
+
+# AI layer
+langchain-core==1.8.5
+langchain-openai==1.8.5
+langchain-mongodb==0.12.1
+langchain-text-splitters==1.2.0
+langgraph==1.2.24
+
+# Documents
+python-frontmatter==1.3.0
+pypdf==7.2.0

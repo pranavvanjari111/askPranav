@@ -1,0 +1,174 @@
+[
+  {
+    "category": "generative_skills",
+    "keywords": [
+      "✦ tech stack"
+    ],
+    "builtin": "skills"
+  },
+  {
+    "category": "generative_metrics",
+    "keywords": [
+      "✦ key metrics",
+      "what are his key metrics",
+      "what are his key achievements"
+    ],
+    "builtin": "metrics"
+  },
+  {
+    "category": "generative_education",
+    "keywords": [
+      "✦ education"
+    ],
+    "builtin": "education"
+  },
+  {
+    "category": "contact",
+    "keywords": [
+      "email",
+      "reach out",
+      "contact",
+      "get in touch"
+    ],
+    "response": "You can reach {name} at [{email}](mailto:{email}) or connect on [LinkedIn]({linkedin}). He's also on [GitHub]({github})."
+  },
+  {
+    "category": "github",
+    "keywords": [
+      "github",
+      "source code",
+      "repository"
+    ],
+    "response": "{name}'s GitHub is [{github_label}]({github}), where his project repositories live."
+  },
+  {
+    "category": "linkedin",
+    "keywords": [
+      "linkedin",
+      "connect with him"
+    ],
+    "response": "{name}'s LinkedIn is [{linkedin_label}]({linkedin}). Feel free to connect and say hello."
+  },
+  {
+    "category": "resume",
+    "keywords": [
+      "resume",
+      "cv",
+      "download cv",
+      "pdf"
+    ],
+    "response": "You can download {name}'s resume with the **Download CV** button. It covers his education, projects, skills and certifications.\n\nQuestions about it? Reach him at [{email}](mailto:{email})."
+  },
+  {
+    "category": "location",
+    "keywords": [
+      "location",
+      "where is he based",
+      "which city",
+      "where does he live"
+    ],
+    "response": "{name} is based in **{location}**."
+  },
+  {
+    "category": "certifications",
+    "keywords": [
+      "certification",
+      "certificate",
+      "certified",
+      "udemy",
+      "hackerrank"
+    ],
+    "builtin": "certifications"
+  },
+  {
+    "category": "problem_solving",
+    "keywords": [
+      "problem solving",
+      "problem-solving",
+      "leetcode",
+      "codechef",
+      "dsa",
+      "competitive programming",
+      "data structures"
+    ],
+    "builtin": "problem_solving"
+  },
+  {
+    "category": "ai_expertise",
+    "keywords": [
+      "ai expertise",
+      "ai skills",
+      "expertise in ai",
+      "experience with ai",
+      "ai experience",
+      "agentic ai",
+      "generative ai",
+      "multi-agent",
+      "multi agent"
+    ],
+    "builtin": "ai_expertise"
+  },
+  {
+    "category": "projects",
+    "keywords": [
+      "major projects",
+      "four projects",
+      "projects",
+      "what has he built",
+      "what did he build",
+      "what projects"
+    ],
+    "builtin": "projects"
+  },
+  {
+    "category": "education",
+    "keywords": [
+      "education",
+      "degree",
+      "cgpa",
+      "where did he study",
+      "college",
+      "university",
+      "academic"
+    ],
+    "builtin": "education"
+  },
+  {
+    "category": "skills",
+    "keywords": [
+      "tech stack",
+      "technical skills",
+      "skills",
+      "programming languages",
+      "what languages",
+      "what tools",
+      "frameworks",
+      "databases"
+    ],
+    "builtin": "skills"
+  },
+  {
+    "category": "why_hire",
+    "keywords": [
+      "why should i hire",
+      "why hire",
+      "why should we hire",
+      "convince me",
+      "pitch"
+    ],
+    "builtin": "why_hire"
+  },
+  {
+    "category": "about",
+    "keywords": [
+      "tell me about {nickname}",
+      "who is {nickname}",
+      "who is he",
+      "about {nickname}",
+      "introduce",
+      "career goals",
+      "career goal"
+    ],
+    "builtin": "about"
+  }
+]

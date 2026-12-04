@@ -1,0 +1,32 @@
+{
+  "summary": "Solved 300+ Data Structures and Algorithms problems on LeetCode and actively participates in CodeChef.",
+  "platforms": [
+    {
+      "name": "LeetCode",
+      "handle": "pranavvv0108",
+      "url": "https://leetcode.com/u/pranavvv0108/",
+      "stat": "300+",
+      "statLabel": "problems solved"
+    },
+    {
+      "name": "CodeChef",
+      "handle": "pranavvv01",
+      "url": "https://www.codechef.com/users/pranavvv01",
+      "stat": "Active",
+      "statLabel": "participant"
+    }
+  ],
+  "topics": [
+    "Arrays",
+    "Strings",
+    "Linked Lists",
+    "Stacks",
+    "Queues",
+    "Trees",
+    "Graphs",
+    "Hashing",
+    "Sorting",
+    "Searching",
+    "Dynamic Programming"
+  ]
+}

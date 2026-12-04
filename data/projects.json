@@ -1,0 +1,82 @@
+{
+  "featured": [
+    {
+      "title": "askPranav AI Portfolio",
+      "description": "An interactive, chat-first AI portfolio powered by RAG and a LangGraph agent. Lets recruiters explore Pranav's skills, education, projects and background through natural-language conversations.",
+      "tags": [
+        "AI",
+        "RAG",
+        "Portfolio"
+      ],
+      "tech": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "Python",
+        "MongoDB Atlas",
+        "LangGraph"
+      ],
+      "image": "/thumbnails/askpranav.webp"
+    },
+    {
+      "title": "AI-Powered Enterprise Knowledge Assistant",
+      "description": "A full-stack enterprise knowledge platform that uses multi-document RAG to give context-aware, source-grounded answers from organizational documents. Includes document upload, semantic vector search, authentication, chat history and streaming AI responses.",
+      "tags": [
+        "AI",
+        "RAG",
+        "Enterprise"
+      ],
+      "tech": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "Python",
+        "LangChain",
+        "FAISS",
+        "OpenAI",
+        "MongoDB"
+      ],
+      "image": "/thumbnails/enterprise-knowledge-assistant.webp",
+      "repoUrl": "https://github.com/pranavvanjari111/Conversational-PDF-RAG-Chatbot"
+    },
+    {
+      "title": "Autonomous AI Customer Support Agent",
+      "description": "An agentic AI system that understands customer queries, reasons over several steps and picks the right tools to resolve support requests. Uses stateful LangGraph workflows and tool calling for knowledge-base search, ticket creation and customer-information retrieval.",
+      "tags": [
+        "Agentic AI",
+        "Automation",
+        "Customer Support"
+      ],
+      "tech": [
+        "Python",
+        "LangGraph",
+        "LangChain",
+        "FastAPI",
+        "OpenAI",
+        "PostgreSQL",
+        "React"
+      ],
+      "image": "/thumbnails/ai-customer-support.webp",
+      "repoUrl": "https://github.com/pranavvanjari111/Autonomous-Customer-Support-Agent"
+    },
+    {
+      "title": "MERN Real-Time Chat Application",
+      "description": "A full-stack real-time messaging app that uses Socket.IO for instant messaging and MongoDB for persistent conversations. Includes JWT authentication, REST APIs and real-time bidirectional communication.",
+      "tags": [
+        "Full Stack",
+        "MERN",
+        "Real-Time"
+      ],
+      "tech": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Socket.IO"
+      ],
+      "image": "/thumbnails/mern-chat.webp",
+      "repoUrl": "https://github.com/pranavvanjari111/ChatMe"
+    }
+  ]
+}

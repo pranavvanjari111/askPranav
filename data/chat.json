@@ -1,0 +1,253 @@
+{
+  "placeholders": [
+    "Ask about Pranav...",
+    "What's his AI expertise?",
+    "Tell me about his projects",
+    "What is his education?",
+    "Is he open to internships?"
+  ],
+  "promptCards": [
+    {
+      "label": "About",
+      "question": "Tell me about Pranav"
+    },
+    {
+      "label": "Projects",
+      "question": "What are his four major projects?"
+    },
+    {
+      "label": "AI",
+      "question": "What's his AI expertise?"
+    },
+    {
+      "label": "Skills",
+      "question": "What's his tech stack?"
+    }
+  ],
+  "generativeChips": [
+    "✦ Tech stack",
+    "✦ Key metrics",
+    "✦ Education"
+  ],
+  "defaultFollowUps": [
+    "What's his AI expertise?",
+    "✦ Tech stack",
+    "What certifications does he have?"
+  ],
+  "sections": [
+    {
+      "id": "about",
+      "label": "About Me",
+      "prompt": "Tell me about Pranav and his career goals"
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "prompt": "What are his technical skills?"
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "prompt": "Tell me about his four major projects"
+    },
+    {
+      "id": "ai-expertise",
+      "label": "AI Expertise",
+      "prompt": "What's his AI expertise?"
+    },
+    {
+      "id": "education",
+      "label": "Education",
+      "prompt": "What is his education?"
+    },
+    {
+      "id": "certifications",
+      "label": "Certifications",
+      "prompt": "What certifications does he have?"
+    },
+    {
+      "id": "problem-solving",
+      "label": "Problem Solving",
+      "prompt": "Tell me about his problem solving on LeetCode and CodeChef"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "prompt": "How can I contact Pranav?"
+    }
+  ],
+  "topics": {
+    "ai": {
+      "keywords": [
+        "ai",
+        "agent",
+        "agents",
+        "rag",
+        "llm",
+        "llms",
+        "langchain",
+        "langgraph",
+        "generative"
+      ],
+      "followUps": [
+        "Tell me about his four major projects",
+        "✦ Tech stack",
+        "What certifications does he have?"
+      ]
+    },
+    "projects": {
+      "keywords": [
+        "project",
+        "projects",
+        "built",
+        "build",
+        "portfolio",
+        "demo"
+      ],
+      "followUps": [
+        "What's his AI expertise?",
+        "✦ Tech stack",
+        "How can I contact Pranav?"
+      ]
+    },
+    "stack": {
+      "keywords": [
+        "stack",
+        "tech",
+        "technology",
+        "tools",
+        "framework",
+        "skill",
+        "skills",
+        "language",
+        "languages",
+        "database"
+      ],
+      "followUps": [
+        "What's his AI expertise?",
+        "Tell me about his four major projects",
+        "✦ Key metrics"
+      ]
+    },
+    "education": {
+      "keywords": [
+        "education",
+        "university",
+        "degree",
+        "school",
+        "college",
+        "cgpa",
+        "hsc",
+        "ssc"
+      ],
+      "followUps": [
+        "What certifications does he have?",
+        "Tell me about his problem solving",
+        "✦ Key metrics"
+      ]
+    },
+    "certifications": {
+      "keywords": [
+        "certification",
+        "certifications",
+        "certificate",
+        "certified",
+        "udemy",
+        "hackerrank"
+      ],
+      "followUps": [
+        "Tell me about his problem solving",
+        "What's his AI expertise?",
+        "What is his education?"
+      ]
+    },
+    "problem": {
+      "keywords": [
+        "problem",
+        "leetcode",
+        "codechef",
+        "dsa",
+        "algorithms",
+        "competitive"
+      ],
+      "followUps": [
+        "What certifications does he have?",
+        "Tell me about his four major projects",
+        "✦ Key metrics"
+      ]
+    },
+    "hire": {
+      "keywords": [
+        "hire",
+        "internship",
+        "internships",
+        "opportunity",
+        "available",
+        "fresher",
+        "looking"
+      ],
+      "followUps": [
+        "Can I see his resume?",
+        "How can I contact Pranav?",
+        "What's his AI expertise?"
+      ]
+    },
+    "about": {
+      "keywords": [
+        "about",
+        "who",
+        "goals",
+        "career",
+        "introduce",
+        "background"
+      ],
+      "followUps": [
+        "Tell me about his four major projects",
+        "What's his AI expertise?",
+        "✦ Education"
+      ]
+    },
+    "contact": {
+      "keywords": [
+        "contact",
+        "email",
+        "reach",
+        "linkedin",
+        "github",
+        "resume"
+      ],
+      "followUps": [
+        "Tell me about his four major projects",
+        "What's his AI expertise?",
+        "✦ Key metrics"
+      ]
+    },
+    "handsome": {
+      "keywords": [
+        "handsome",
+        "attractive",
+        "cute",
+        "gorgeous",
+        "appearance"
+      ],
+      "followUps": [
+        "Okay but what's his tech stack?",
+        "Tell me about his actual work",
+        "✦ Key metrics"
+      ]
+    },
+    "hello": {
+      "keywords": [
+        "hello",
+        "hi",
+        "hey",
+        "help"
+      ],
+      "followUps": [
+        "What's his AI expertise?",
+        "Tell me about his four major projects",
+        "✦ Tech stack"
+      ]
+    }
+  }
+}

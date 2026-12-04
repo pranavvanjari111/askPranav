@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "prefix": "ask",
+    "siteTitle": "askPranav — AI Portfolio",
+    "domain": "https://your-domain.com"
+  },
+  "name": "Pranav Vanjari",
+  "nickname": "Pranav",
+  "title": "Aspiring AI Engineer & Full-Stack Developer",
+  "tagline": "Building AI-powered products with React, FastAPI & LangGraph",
+  "summary": "Final-year B.E. Computer Engineering student at PCCoER, Pune, and aspiring AI and Software Engineer focused on Generative AI, Agentic AI and full-stack development. Builds end-to-end products: React front ends, FastAPI and Node.js back ends, and LLM, RAG and AI-agent pipelines.",
+  "status": "Final-year B.E. Computer Engineering student at PCCoER, Pune",
+  "availability": "Open to internships & fresher roles",
+  "location": "Pune, India",
+  "email": "pranavvanjari856@gmail.com",
+  "phone": "",
+  "linkedin": "https://linkedin.com/in/pranav-vanjari111",
+  "github": "https://github.com/pranavvanjari111",
+  "cvUrl": "/assets/Pranav-Vanjari-Resume.pdf",
+  "cvFilename": "Pranav_Vanjari_Resume.pdf",
+  "avatarBase": "/avatar/pranav",
+  "profileImage": "/profile-full.webp",
+  "profileImageAlt": "Pranav Vanjari"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "metric": "300+",
+    "label": "DSA problems solved",
+    "context": "LeetCode",
+    "prompt": "How many DSA problems has Pranav solved, and where?"
+  },
+  {
+    "metric": "4",
+    "label": "Major projects",
+    "context": "Projects",
+    "prompt": "Tell me about his four major projects"
+  },
+  {
+    "metric": "5",
+    "label": "Programming languages",
+    "context": "Technical Skills",
+    "prompt": "Which programming languages does Pranav know?"
+  },
+  {
+    "metric": "8.30",
+    "label": "Academic CGPA / 10",
+    "context": "Education",
+    "prompt": "What is Pranav's academic CGPA and educational background?"
+  }
+]
