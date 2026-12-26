@@ -1,72 +1,59 @@
 {
   "featured": [
     {
-      "title": "askPranav AI Portfolio",
-      "description": "An interactive, chat-first AI portfolio powered by RAG and a LangGraph agent. Lets recruiters explore Pranav's skills, education, projects and background through natural-language conversations.",
-      "tags": [
-        "AI",
-        "RAG",
-        "Portfolio"
-      ],
-      "tech": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "Python",
-        "MongoDB Atlas",
-        "LangGraph"
-      ],
-      "image": "/thumbnails/askpranav.webp"
-    },
-    {
-      "title": "AI-Powered Enterprise Knowledge Assistant",
-      "description": "A full-stack enterprise knowledge platform that uses multi-document RAG to give context-aware, source-grounded answers from organizational documents. Includes document upload, semantic vector search, authentication, chat history and streaming AI responses.",
-      "tags": [
-        "AI",
-        "RAG",
-        "Enterprise"
-      ],
-      "tech": [
-        "React",
-        "TypeScript",
-        "FastAPI",
-        "Python",
-        "LangChain",
-        "FAISS",
-        "OpenAI",
-        "MongoDB"
-      ],
-      "image": "/thumbnails/enterprise-knowledge-assistant.webp",
-      "repoUrl": "https://github.com/pranavvanjari111/Conversational-PDF-RAG-Chatbot"
-    },
-    {
-      "title": "Autonomous AI Customer Support Agent",
-      "description": "An agentic AI system that understands customer queries, reasons over several steps and picks the right tools to resolve support requests. Uses stateful LangGraph workflows and tool calling for knowledge-base search, ticket creation and customer-information retrieval.",
-      "tags": [
-        "Agentic AI",
-        "Automation",
-        "Customer Support"
-      ],
+      "title": "RepoMind – AI-Powered Codebase Analysis Platform",
+      "description": "An AI-powered platform that analyzes uploaded project ZIP files to understand codebase architecture, identify issues, and suggest improvements. Uses LangGraph workflows for architecture mapping, code review, actionable recommendations, and AI-generated code suggestions.",
+      "tags": ["Agentic AI", "Code Analysis", "Automation"],
       "tech": [
         "Python",
         "LangGraph",
-        "LangChain",
         "FastAPI",
-        "OpenAI",
-        "PostgreSQL",
-        "React"
+        "React",
+        "TypeScript",
+        "Ollama",
+        "SQLite"
       ],
-      "image": "/thumbnails/ai-customer-support.webp",
-      "repoUrl": "https://github.com/pranavvanjari111/Autonomous-Customer-Support-Agent"
+      "image": "/thumbnails/repomind.webp",
+      "liveUrl": "https://repomind-vzby.onrender.com/",
+      "frontendUrl": "https://repomind-red.vercel.app/"
     },
     {
-      "title": "MERN Real-Time Chat Application",
-      "description": "A full-stack real-time messaging app that uses Socket.IO for instant messaging and MongoDB for persistent conversations. Includes JWT authentication, REST APIs and real-time bidirectional communication.",
-      "tags": [
-        "Full Stack",
-        "MERN",
-        "Real-Time"
+      "title": "AI Agent Evaluation and Red-Teaming Platform",
+      "description": "An automated platform for evaluating AI agents on task accuracy, reliability, and security. Features configurable test suites, repeated test runs, trace recording, LLM-as-a-Judge evaluation, and prompt injection testing to identify performance issues and security vulnerabilities.",
+      "tags": ["Agentic AI", "AI Evaluation", "Security"],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Docker",
+        "PostgreSQL",
+        "React",
+        "TypeScript"
       ],
+      "image": "/thumbnails/agent-evaluation.webp"
+    },
+    {
+      "title": "Multi-Agent AI Customer Support System",
+      "description": "A supervisor-based multi-agent customer support system with specialized agents for knowledge retrieval, order management, payments, and customer escalation. Implements RAG-based responses, tool calling, human-in-the-loop approval, and real-time agent execution monitoring.",
+      "tags": ["Multi-Agent AI", "RAG", "Automation"],
+      "tech": [
+        "Python",
+        "LangGraph",
+        "FastAPI",
+        "React",
+        "TypeScript",
+        "MongoDB",
+        "RAG",
+        "Docker"
+      ],
+      "image": "/thumbnails/ai-customer-support.webp",
+      "repoUrl": "https://github.com/pranavvanjari111/Autonomous-Customer-Support-Agent",
+      "liveUrl": "https://support-desk-l799.onrender.com"
+    },
+    {
+      "title": "Real-Time Chat Application (MERN)",
+      "description": "A full-stack real-time messaging application using Socket.IO for instant two-way communication and MongoDB for persistent conversations. Includes JWT authentication and REST APIs for secure user access and messaging.",
+      "tags": ["Full Stack", "MERN", "Real-Time"],
       "tech": [
         "React",
         "TypeScript",
@@ -78,5 +65,9 @@
       "image": "/thumbnails/mern-chat.webp",
       "repoUrl": "https://github.com/pranavvanjari111/ChatMe"
     }
-  ]
+  ],
+  "profileLinks": {
+    "linkedin": "https://linkedin.com/in/pranav-vanjari111",
+    "github": "https://github.com/pranavvanjari111"
+  }
 }
