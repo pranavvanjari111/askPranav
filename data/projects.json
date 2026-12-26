@@ -13,7 +13,7 @@
         "Ollama",
         "SQLite"
       ],
-      "image": "/thumbnails/repomind.webp",
+      "image": "/thumbnails/RepoMind.png",
       "liveUrl": "https://repomind-vzby.onrender.com/",
       "frontendUrl": "https://repomind-red.vercel.app/"
     },
@@ -30,7 +30,7 @@
         "React",
         "TypeScript"
       ],
-      "image": "/thumbnails/agent-evaluation.webp"
+      "image": "/thumbnails/AI Agent Evaluation and Red-Teaming Platform.png"
     },
     {
       "title": "Multi-Agent AI Customer Support System",
